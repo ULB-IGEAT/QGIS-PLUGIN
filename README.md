@@ -1,6 +1,6 @@
 <img src="igeat_ulb/logo_gravitr.png" alt="gravitR" width="100" align="right">
 
-# IGEAT-ULB — Gravity-based accessibility modelling in QGIS
+# IGEAT-ULB — Gravity-based accessibility model for QGIS
 
 The **IGEAT-ULB** plugin lets you run gravitR models directly in QGIS without installing R.
 
