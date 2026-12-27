@@ -25,8 +25,8 @@ Requires **QGIS 3.40 or later in the 3.x series**.
 
 The plugin adds two point layers to QGIS. Both attribute tables include the estimated mean distance to access services, in metres (`gr_mean_m`).
 
-- **Supply** — For each facility, the model estimates how far users travel on average to reach it. Red circle area is proportional to capacity.
-- **Demand** — For each demand location, the model estimates how far users travel on average to access services. Circle area is proportional to demand. Colour shows mean distance, from yellow for short distances to purple for long distances.
+- **Supply** — For each facility, the model estimates how far users travel on average to reach it. 
+- **Demand** — For each demand location, the model estimates how far users travel on average to access services.
 
 The flow table, detailing the estimated flows and distances between each supply and demand location, is available as an optional output.
 
