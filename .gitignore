@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+*.gpkg-wal
+*.gpkg-shm
+symbology-style.db
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron

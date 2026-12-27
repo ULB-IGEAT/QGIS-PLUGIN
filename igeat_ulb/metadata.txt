@@ -1,0 +1,17 @@
+[general]
+name=IGEAT-ULB
+description=Allocation gravitaire et accessibilité spatiale par convergence de Furness
+about=Portage Python de gravitr 0.9 (Hugo Perilleux et Pierre Marissal, IGEAT-ULB). Calcule les flux, les distances moyennes et les écarts entre offre et demande à partir de couches ponctuelles.
+version=1.0
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+author=Hugo Perilleux, Pierre Marissal (GravitR / IGEAT-ULB)
+email=hugoperilleux@gmail.com
+homepage=https://ulb-igeat.github.io/gravitr/
+repository=https://github.com/ULB-IGEAT/gravitr
+tracker=https://github.com/ULB-IGEAT/gravitr/issues
+category=Vector
+experimental=False
+hasProcessingProvider=True
+icon=logo_igeat.png
+changelog=1.0 — Première version du modèle gravitaire pour QGIS, avec exemples bruxellois et cartographie automatique.

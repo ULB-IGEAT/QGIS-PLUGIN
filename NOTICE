@@ -1,0 +1,15 @@
+IGEAT-ULB — Modèle gravitaire d'accessibilité, portage QGIS/Python.
+Source GravitR 0.9 : Hugo Perilleux et Pierre Marissal (IGEAT-ULB).
+https://github.com/ULB-IGEAT/gravitr/tree/6ec9bfc0d884ce139594f6807d17c1ea66e30479
+Licence de la source indiquée dans DESCRIPTION : CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Modifications de cette version : transposition Python/NumPy, interface PyQGIS,
+contrôles d'entrée, traitement explicite des poids nuls, mise à l'échelle
+optionnelle, sorties géographiques, import CSV, conversion des exemples R
+en GeoPackage, et tests. Distribution de travail sous les conditions de la
+licence d'origine ; aucune nouvelle autorisation d'usage commercial ou de
+relicenciation n'est accordée. Les logos institutionnels sont issus du dépôt
+et ne constituent pas une autorisation indépendante quant à leur usage.
+Avant diffusion officielle ou publication sur un dépôt de plugins QGIS,
+vérifier avec les auteurs les droits de redistribution et la licence requise.
