@@ -10,7 +10,7 @@ By combining distance-decay effects with capacity constraints and competition be
 
 ## Installation
 
-1. Download [igeat-ulb-1.0.zip](https://github.com/ULB-IGEAT/ULB-IGEAT-QGIS-PLUGIN/releases/download/v1.0/igeat-ulb-1.0.zip).
+1. Download [igeat-ulb-1.0.zip](https://github.com/ULB-IGEAT/QGIS-PLUGIN/releases/download/v1.0/igeat-ulb-1.0.zip).
 2. In QGIS, go to **Plugins → Manage and Install Plugins → Install from ZIP** and select the ZIP file without extracting it.
 
 Requires **QGIS 3.40 or later in the 3.x series**.
